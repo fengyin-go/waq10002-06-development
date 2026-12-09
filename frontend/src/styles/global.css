@@ -253,3 +253,22 @@ h2 {
 }
 .status-legend { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 10px; font-size: 12px; color: var(--muted); }
 .legend-item { background: #eef2f7; border-radius: 999px; padding: 2px 10px; }
+.col-check { width: 44px; text-align: center; }
+.col-check input { width: 16px; height: 16px; }
+.batch-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; }
+.batch-select-all { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; white-space: nowrap; }
+.batch-select-all input { width: 16px; height: 16px; }
+.batch-hint { color: var(--muted); font-size: 12px; }
+.batch-result { border: 1px solid var(--border); border-left: 4px solid var(--brand); border-radius: 10px; background: #fff; padding: 12px 14px; margin-bottom: 12px; }
+.batch-result-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 13px; margin-bottom: 8px; }
+.batch-item-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px; }
+.batch-item-list li { display: flex; align-items: center; gap: 8px; font-size: 12px; border-bottom: 1px solid #f0f2f5; padding: 4px 2px; }
+.batch-item-id { font-family: "IBM Plex Mono", monospace; color: var(--muted); }
+.batch-outcome { border-radius: 999px; padding: 1px 8px; font-size: 11px; }
+.outcome-办成 { background: #dcf5e3; color: #17663a; }
+.outcome-待处理 { background: #fdf0d5; color: #9a6700; }
+.outcome-已撤回 { background: #fde2e1; color: #b42318; }
+.batch-item-msg { color: var(--muted); }
+.cell-hint { margin: 4px 0 0; font-size: 11px; color: var(--muted); }
+.basis-box { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px; align-items: center; font-size: 11px; color: var(--muted); }
+.basis-tag { background: #eef2f7; border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
